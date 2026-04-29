@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreaTea — Магазин лучшего чая</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="main-header">
+    <div class="logo-block">
+        <a href="index.html" class="main-logo">GreaTea</a>
+    </div>
+
+    <div class="container header-container">
+        <nav class="main-navigation">
+            <ul class="nav-list">
+                <li><a href="#about-section" class="nav-link">О нас</a></li>
+                <li><a href="#promo-section" class="nav-link">Акции</a></li>
+                <li><a href="#reviews-section" class="nav-link">Отзывы</a></li>
+                <li><a href="#" class="nav-link">Категории</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <a href="#" class="btn-login">Войти</a>
+            <div class="cart-widget">
+                <img src="img/icon-cart.svg" alt="Корзина" class="cart-icon">
+                <span class="cart-total">0 руб.</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Ваш путь к идеальному чаепитию</h1>
+                <p class="hero-description">
+                    Окунись в мир уникальных путешествий и вкусных увлечений по всей стране.
+                    Такой чай можно попробовать только у нас!
+                </p>
+                <a href="#catalog" class="btn-order">Заказать</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="section-title">РЕКОМЕНДУЕМ</div>
+        <p class="section-subtitle">Заказать можно как здесь, так и в нашем приложении</p>
+
+        <article class="products-grid">
+            <div class="product-card">
+                <img src="img/tea.png" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Банановый улун</h3>
+                    <div class="product-meta">
+                        <span>150 руб</span>
+                        <span>100 г</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="img/tea2.png" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Моли Сюэ Хуа</h3>
+                    <div class="product-meta">
+                        <span>800 руб</span>
+                        <span>100 г</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/tea3.png" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Белый лотос благоденствия</h3>
+                    <div class="product-meta">
+                        <span>190 руб</span>
+                        <span>100 г</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/tea4.png" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Чай зеленый "Мохито"</h3>
+                    <div class="product-meta">
+                        <span>600 руб</span>
+                        <span>100 г</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/tea5.png" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Ганпаудер (Порох)</h3>
+                    <div class="product-meta">
+                        <span>250 руб</span>
+                        <span>100 г</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="img/tea6.png" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Ганпаудер (Порох)</h3>
+                    <div class="product-meta">
+                        <span>600 руб</span>
+                        <span>100 г</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/tea7.png" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Банановый улун</h3>
+                    <div class="product-meta">
+                        <span>150 руб</span>
+                        <span>100 г</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/tea2.png" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-name">Чай черный "Граф Монте-Кристо" </h3>
+                    <div class="product-meta">
+                        <span>850 руб</span>
+                        <span>100 г</span>
+                    </div>
+                </div>
+            </div>
+
+        </article>
+
+        <div class="more-container">
+            <a href="#" class="btn-more">Увидеть больше</a>
+        </div>
+    </section>
+
+    <section id="about-section" class="about-section">
+        <div class="about-card">
+            <h2 class="about-title">О нас</h2>
+            <p class="about-text">
+                Добро пожаловать в GreaTea — пространство,
+                где традиции чаепития встречаются с современным подходом к качеству.
+                Мы убеждены: чай — это не просто горячий напиток, это ритуал, пауза в
+                бесконечном потоке дел и возможность подарить себе минуту настоящей гармонии.<br>
+                Наша история началась с путешествий по регионам, славящимся своими чайными терруарами:
+                от туманных гор Китая и Цейлона до плантаций Индии и Кении. Мы лично отбираем каждый лист,
+                чтобы в вашу чашку попадало только лучшее.
+            </p>
+        </div>
+    </section>
+
+    <section id="promo-section" class="promo-section">
+        <div class="container">
+            <h2 class="section-title">Акции</h2>
+            <p class="section-subtitle">Множество скидок каждый день</p>
+
+            <div class="products-flex-container">
+                <div class="product-card">
+                    <img src="img/tea-akk.png" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Чай зелёный "Свежая ромашка" всего</h3>
+                        <div class="product-meta">
+                            <span>600 руб</span>
+                            <span>100 г</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/tea.png" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Банановый улун + Моли Сюэ Хуа  всего </h3>
+                        <div class="product-meta">
+                            <span>1500 руб</span>
+                            <span>100 г</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/tea7.png" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Моли Сюэ Хуа  всего</h3>
+                        <div class="product-meta">
+                            <span>800 руб</span>
+                            <span>100 г</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/tea-ak.png" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Чай зелёный "Жасмин" всего</h3>
+                        <div class="product-meta">
+                            <span>700 руб</span>                        <span>100 г</span>
+                            <span>100 г</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="more-container">
+                <a href="#" class="btn-more">Увидеть больше</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews-section" class="reviews-section">
+        <div class="reviews-container">
+            <div class="review-image-left">
+                <img src="img/tea-big.png" alt="Чайная церемония">
+            </div>
+
+            <div class="review-content">
+                <h2 class="reviews-title">Отзывы наших <br> клиентов</h2>
+
+                <div class="review-card">
+                    <h3 class="review-author">Максим Некрасов</h3>
+                    <p class="review-text">
+                        Порадовал большой выбор — есть и классика, и редкие сорта. Сайт удобный, заказ
+                        оформила быстро. Консультанты вежливые: помогли с выбором и дали советы по завариванию.
+                        Доставка в срок, упаковка надёжная, чай свежий и ароматный. Очень удобно, что есть
+                        маленькие упаковки для пробы и большие — для постоянного употребления.
+                        Обязательно вернусь за новыми покупками и буду рекомендовать вас друзьям!
+                    </p>
+
+                    <div class="review-stars">
+                        <img src="img/star.svg" alt="star">
+                        <img src="img/star.svg" alt="star">
+                        <img src="img/star.svg" alt="star">
+                        <img src="img/star.svg" alt="star">
+                        <img src="img/star.svg" alt="star">
+                    </div>
+
+                    <span class="review-date">13 декабря 2019</span>
+
+                    <div class="review-controls">
+                        <div class="slider-arrows">
+                            <button class="btn-arrow"><img src="img/arrow-left.svg" alt="prev"></button>
+                            <button class="btn-arrow"><img src="img/arrow-right.svg" alt="next"></button>
+                        </div>
+                        <a href="#" class="btn-write-review">Написать отзыв</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-image-right">
+                <img src="img/tea-small.png" alt="Чашка чая">
+            </div>
+        </div>
+    </section>
+
+    <section class="join-section">
+        <div class="join-container">
+
+            <div class="join-content">
+
+                <div class="map-wrapper">
+                    <h2 class="join-title">Вступай в нашу<br>команду!</h2>
+                    <img src="img/map.png" alt="Карта проезда" class="map-img">
+                </div>
+
+                <div class="form-wrapper">
+                    <p class="form-instruction">Введите ваши данные, чтобы мы могли с вами связаться</p>
+
+                    <form action="#" class="join-form">
+                        <div class="input-group">
+                            <label for="user-name">Ваше имя</label>
+                            <input type="text" id="user-name" placeholder="Введите ваше имя">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="user-phone">Ваш телефон</label>
+                            <input type="tel" id="user-phone" placeholder="Введите ваш телефон">
+                        </div>
+
+                        <button type="submit" class="btn-submit">Оформить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <hr class="footer-line">
+        <p class="copyright">GreaTea &copy; 2025г.</p>
+    </div>
+</footer>
+</body>
+</html>
