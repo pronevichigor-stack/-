@@ -1,0 +1,219 @@
+
+.login-main {
+    min-height: calc(100vh - 160px);
+    background: url('../img/fon-login.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.login-card {
+    background: #0B0D0C;
+    padding: 45px 40px 50px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease;
+}
+
+.login-card h1 {
+    font-family: 'REM', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #84a86e;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.subtitle {
+    font-family: 'REM', sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+/* Группы полей ввода */
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    font-family: 'REM', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px 18px;
+    background: #F8F8F8;
+    border: 1px solid #E0E0E0;
+    border-radius: 16px;
+    font-family: 'REM', sans-serif;
+    font-size: 16px;
+    color: #1E1F21;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #7AA764;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(122, 167, 100, 0.2);
+}
+
+.form-group input::placeholder {
+    color: #B0B0B0;
+    font-weight: 400;
+}
+
+/* Чекбокс "Запомнить меня" */
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.remember-me input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #7AA764;
+    cursor: pointer;
+}
+
+.remember-me label {
+    font-family: 'REM', sans-serif;
+    font-size: 15px;
+    color: #B0B0B0;
+    cursor: pointer;
+}
+
+/* Кнопка Войти */
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background: #7AA764;
+    border: none;
+    border-radius: 16px;
+    font-family: 'REM', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+    margin-bottom: 12px;
+}
+
+.btn-submit:hover {
+    background: #648b4f;
+    transform: translateY(-1px);
+}
+
+/* Кнопка Регистрация */
+.btn-register {
+    width: 100%;
+    padding: 14px;
+    background: transparent;
+    border: 1.5px solid #7AA764;
+    border-radius: 16px;
+    font-family: 'REM', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #7AA764;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 16px;
+}
+
+.btn-register:hover {
+    background: rgba(122, 167, 100, 0.08);
+    border-color: #648b4f;
+    color: #648b4f;
+}
+
+/* Разделитель "Другой способ" */
+.divider {
+    text-align: center;
+    margin: 24px 0;
+    position: relative;
+}
+
+.divider::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: #E8E8E8;
+}
+
+.divider span {
+    background: #0B0D0C;
+    padding: 0 18px;
+    position: relative;
+    font-family: 'REM', sans-serif;
+    font-size: 14px;
+    color: #E8E8E8;
+}
+
+/* Кнопка Google */
+.btn-google {
+    width: 100%;
+    padding: 12px;
+    background: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    font-family: 'REM', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #444444;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 20px;
+}
+
+.btn-google:hover {
+    background: #F9F9F9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.btn-google svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Ссылка "Забыли пароль?" */
+.forgot-password {
+    display: block;
+    text-align: center;
+    font-family: 'REM', sans-serif;
+    font-size: 14px;
+    color: #7AA764;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.forgot-password:hover {
+    color: #648b4f;
+    text-decoration: underline;
+}
+

@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Rokkitt';
+    src: url('../fonts/Rokkitt-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'REM';
+    src: url('../fonts/REM-Regular.ttf') format('truetype');
+    font-style: normal;
+}
+
+h1{
+    font-family: 'REM';
+    line-height: 0.6rem;
+    font-weight: normal;
+
+}

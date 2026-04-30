@@ -1,15 +1,5 @@
-@font-face {
-    font-family: 'Rokkitt';
-    src: url('../fonts/Rokkitt-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'REM';
-    src: url('../fonts/REM-Regular.ttf') format('truetype');
-    font-style: normal;
-}
+@import "css/font.css";
+@import "css/login.css";
 
 /* 2. ОБЩИЕ СТИЛИ */
 * {
@@ -20,12 +10,13 @@
 
 body {
     font-family: 'REM', sans-serif;
-    color: #FFFBF4;
+    color: #FFFFFF;
+    background-color: #1E1F21;
 }
 
 /* 3. ШАПКА САЙТА (HEADER) */
 .main-header {
-    background-color: #FFFBF4;
+    background-color: #1E1F21;
     height: 100px;
     display: flex;
     align-items: center;
@@ -76,7 +67,7 @@ body {
     font-family: 'REM', sans-serif;
     position: relative;
     text-decoration: none;
-    color: #0A3C00;
+    color: #7AA764;
     font-size: 20px;
     transition: font-weight 0.2s ease;
 }
@@ -88,7 +79,7 @@ body {
     height: 2px;
     bottom: 0;
     left: 0;
-    background-color: #0A3C00;
+    background-color: #7AA764;
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.3s ease-out;
@@ -96,6 +87,64 @@ body {
 
 .nav-link:hover::after {
     transform: scaleX(1);
+}
+
+.dropdown {
+    position: relative;
+}
+
+/* Стили самого выпадающего меню */
+.submenu {
+    position: absolute;
+    top: 100%; /* Появляется строго под ссылкой */
+    left: 50%;
+    transform: translateX(-50%); /* Центрируем меню относительно текста */
+
+    background-color: rgba(122, 167, 100, 0.9); /* Ваш цвет #7AA764 с прозрачностью */
+    list-style: none;
+    padding: 10px 0;
+    margin: 10px 0 0 0; /* Отступ сверху, чтобы не прилипало */
+    border-radius: 8px;
+    min-width: 180px;
+
+    /* Скрываем по умолчанию */
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 100;
+}
+
+/* Ссылки внутри выпадающего меню */
+.submenu li a {
+    display: block;
+    padding: 10px 20px;
+    color: #FFFBF4;
+    text-decoration: none;
+    font-family: 'REM', sans-serif;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+/* Эффект при наведении на пункт в подменю */
+.submenu li a:hover {
+    background-color: rgba(255, 255, 244, 0.2);
+}
+
+/* Отображение при наведении на родительский li */
+.dropdown:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    margin-top: 5px; /* Небольшая анимация подъема */
+}
+
+/* Невидимая область, чтобы меню не закрывалось, пока ведем мышкой */
+.dropdown::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 15px;
 }
 
 .user-actions {
@@ -108,18 +157,18 @@ body {
 /* Кнопка Войти */
 .btn-login {
     font-family: 'REM', sans-serif;
-    border: 1.5px solid #0A3C00; /* Цвет обводки из твоего запроса */
+    border: 1.5px solid #7AA764; /* Цвет обводки из твоего запроса */
     padding: 10px 45px;
     border-radius: 12px;
     text-decoration: none;
-    color: #0A3C00;
+    color: #7AA764;
     font-size: 18px;
     font-weight: 500;
     transition: all 0.3s ease;
 }
 
 .btn-login:hover {
-    background-color: #0A3C00;
+    background-color: #7AA764;
     color: #FFFBF4;
 }
 
@@ -128,7 +177,7 @@ body {
     display: flex;
     align-items: center;
     gap: 12px;
-    color: #0A3C00;
+    color: #7AA764;
     font-size: 18px;
 }
 
@@ -187,7 +236,7 @@ body {
 
 .section-subtitle {
     font-family: 'REM', sans-serif;
-    color: #84a86e;
+    color: #C5C5C5;
     font-size: 24px;
     margin-bottom: 50px;
     margin-left: 100px;
@@ -208,7 +257,7 @@ body {
     border-radius: 15px;
     overflow: hidden;
     height: 400px;
-    background-color: #f0f0f0;
+    background-color: #1E1F21;
 
     /* Анимация перехода */
     transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
@@ -306,7 +355,7 @@ body {
 }
 
 .about-card {
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(0, 0, 0, 0.60);
     backdrop-filter: blur(10px);
     padding: 60px;
     max-width: 940px;
@@ -327,7 +376,7 @@ body {
 .about-text {
     font-family: 'REM', sans-serif;
     font-weight: 400;
-    color: #7AA764;
+    color: #FFFFFF;
     font-size: 24px;
     line-height: 1.6;
 }
@@ -370,7 +419,7 @@ body {
 
 /* 8. СЕКЦИЯ ОТЗЫВОВ */
 .reviews-section {
-    background-color: #BEB5A6; /* Тот самый бежево-серый фон с фото */
+    background-color: #94AD7D; /* Тот самый бежево-серый фон с фото */
     padding: 70px;
     margin-top: 50px;
     overflow: hidden;
@@ -475,7 +524,7 @@ body {
 .btn-write-review {
     font-family: 'REM', sans-serif;
     text-decoration: none;
-    color: #FFFBF4;
+    color: #FFFFFF;
     border: 1.5px solid #FFFBF4;
     padding: 15px 50px;
     border-radius: 15px;
@@ -486,13 +535,13 @@ body {
 
 .btn-write-review:hover {
     background-color: #FFFBF4;
-    color: #C0B7A8;
+    color: #FFFFFF;
 }
 
 /* 9. СЕКЦИЯ КОМАНДЫ */
 .join-section {
     padding: 100px;
-    background-color: #FFFBF4; /* Светлый фон как в шапке */
+    background-color: #1E1F21; /* Светлый фон как в шапке */
 }
 
 .join-container {
@@ -523,6 +572,22 @@ body {
     height: auto;
     border-radius: 20px;
     display: block;
+}
+
+.btn-write-review-gr{
+    font-family: 'REM', sans-serif;
+    text-decoration: none;
+    color: #FFFFFF;
+    border: 1.5px solid #FFFBF4;
+    padding: 15px 50px;
+    border-radius: 15px;
+    font-size: 20px;
+    background-color: rgba(255, 251, 244, 0.1);
+    transition: all 0.3s;
+}
+
+.btn-write-review-gr:hover {
+    background-color: rgba(255, 251, 244, 0.2);
 }
 
 /* Стили формы */
@@ -591,7 +656,7 @@ body {
 
 /* 10. ПОДВАЛ (FOOTER) */
 .main-footer {
-    background-color: #FFFBF4;
+    background-color: #1E1F21;
 }
 
 .footer-container {
@@ -605,6 +670,7 @@ body {
     height: 1px;
     background-color: #84a86e;
     opacity: 0.5;
+    margin-top: 25px;
 }
 
 .copyright {
